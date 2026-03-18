@@ -1,0 +1,82 @@
+html,
+body {
+    overflow-x: hidden;
+}
+
+body {
+    height: 100000px;
+}
+
+
+
+.img_fex {
+    background-image: url(../img/img__4.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+}
+
+.back_img1 {
+    background-image: url(../img/img_5.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.hov:hover {
+    transform: scale(1.05);
+    transition: all 0.7s;
+}
+
+
+.aft {
+    position: relative;
+    overflow: hidden;
+}
+
+.aft::before {
+    content: "New";
+    position: absolute;
+    left: -40px;
+    top: 12px;
+    background: #ffc107;
+    /* accent color */
+    color: #000;
+    padding: 6px 48px;
+    transform: rotate(-45deg);
+    font-weight: 700;
+    font-size: 0.8rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, opacity 0.3s;
+    z-index: 2;
+    opacity: 0.95;
+}
+
+.aft::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 40%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.35));
+    z-index: 1;
+    pointer-events: none;
+    transition: height 0.3s ease;
+}
+
+.aft:hover::before {
+    transform: rotate(-45deg) translateY(-6px) translateX(6px);
+}
+
+.aft:hover::after {
+    height: 55%;
+}
+
+.aft .card-body {
+    position: relative;
+    z-index: 3;
+}
